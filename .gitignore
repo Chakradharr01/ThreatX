@@ -1,0 +1,40 @@
+# Files and directories created by pub
+.dart_tool/
+.packages
+
+# Pubspec overrides
+pubspec_overrides.yaml
+
+# Agents
+.dart_skills/
+.agents/
+.claude/
+.gemini/
+.cursor/
+.vscode/mcp.json
+.codex/
+.mcp.json
+
+# Serverpod Cloud CLI
+.scloud/
+
+# Serverpod App Studio: this machine's preview address and screenshots
+.appstudio/preview.json
+.appstudio/screenshots/
+
+# Secrets and private credentials
+**/passwords.yaml
+**/google-client-secret.json
+**/.env
+**/.env.*
+**/secrets/
+**/credentials/
+
+# Server configuration containing secrets
+threatx_server/config/*.yaml
+threatx_server/config/*.json
+
+# Build outputs
+**/build/
+**/.dart_tool/
+**/node_modules/
